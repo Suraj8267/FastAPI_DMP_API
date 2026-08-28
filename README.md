@@ -53,8 +53,7 @@ patient-management-system/
 ### 1. Clone the repository
 
 ```bash
-git clone <your-github-repository-url>
-cd patient-management-system
+git clone [<your-github-repository-url>](https://github.com/Suraj8267/FastAPI_DMP_API.git)
 ```
 
 ### 2. Create a virtual environment
