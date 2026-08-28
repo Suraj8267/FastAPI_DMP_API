@@ -315,7 +315,7 @@ DELETE /delete/P001
 
 ---
 
-# 🧮 BMI Calculation
+# BMI Calculation
 
 BMI is calculated automatically using:
 
